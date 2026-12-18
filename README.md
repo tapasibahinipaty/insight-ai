@@ -4,7 +4,7 @@ Insight AI is an AI-powered SaaS analytics dashboard designed to help users moni
 
 ## Live Demo
 
-**Live Application:** (https://insight-ai-nbabbhhv5-insight-ai5.vercel.app/login)
+**Live Application:** https://insight-ai-nbabbhhv5-insight-ai5.vercel.app/login
 
 **GitHub Repository:** https://github.com/tapasibahinipaty/insight-ai
 
