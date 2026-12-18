@@ -30,7 +30,6 @@ export default function Home() {
   const router = useRouter();
 const supabase = createClient();
 
-  const [count, setCount] = useState(0);
 
   const [activeTab, setActiveTab] = useState("Dashboard");
 
@@ -142,23 +141,7 @@ onClick={() => {
         </div>
 
 
-        {/* Counter Section */}
-<div className="bg-white p-6 rounded-xl shadow mt-8">
-  <h2 className="text-xl font-bold">
-    Visitor Counter
-  </h2>
-
-  <p className="text-3xl font-bold mt-4">
-    {count}
-  </p>
-
-  <button
-    onClick={() => setCount(count + 1)}
-    className="bg-blue-600 text-white px-4 py-2 rounded-lg mt-4"
-  >
-    Increase Count
-  </button>
-</div>
+        
 
 
 
