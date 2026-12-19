@@ -28,6 +28,9 @@ export default function CustomerTable() {
 
   const supabase = createClient();
 
+useEffect(() => {
+  const supabase = createClient();
+
   async function fetchCustomers() {
     setIsLoading(true);
 
@@ -47,9 +50,8 @@ export default function CustomerTable() {
     setIsLoading(false);
   }
 
-  useEffect(() => {
-    fetchCustomers();
-  }, []);
+  fetchCustomers();
+}, []);
 
   async function handleAddCustomer(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
